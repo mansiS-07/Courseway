@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+instance/
+*.db
+venv/
+node_modules/
+dist/
+*.pyc
